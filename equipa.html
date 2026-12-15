@@ -1,13 +1,58 @@
+
 <!DOCTYPE html>
 <html lang="pt">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Equipa | Community Workshop ETE</title>
-  <link rel="stylesheet" href="css/styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Equipa | Eyes to Earth</title>
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <!-- Conteúdo da página: Equipa -->
-  <script src="js/script.js"></script>
+
+<header class="site-header">
+    <a href="index.html" class="logo">EYES <span>TO EARTH</span></a>
+
+    <nav class="main-nav">
+        <a href="index.html">Início</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="plataforma.html">Plataforma</a>
+        <a href="equipa.html">Equipa</a>
+        <a href="galeria.html">Galeria</a>
+        <a href="materiais.html">Materiais</a>
+        <a href="contactos.html">Contactos</a>
+    </nav>
+
+    <select id="languageSelector">
+        <option value="pt">PT</option>
+        <option value="en">EN</option>
+        <option value="fr">FR</option>
+    </select>
+</header>
+
+<section class="page-banner">
+    <p class="eyebrow">EYES TO EARTH</p>
+    <h1>A Nossa Equipa</h1>
+    <p>Conheça as pessoas por detrás desta iniciativa de ciência, tecnologia e inovação.</p>
+</section>
+
+<main class="content-section container">
+    <div class="section-heading">
+        <h2>As pessoas por detrás do projecto</h2>
+        <p class="section-text">
+            Uma equipa dedicada à partilha de conhecimento,
+            à inovação e à aproximação da ciência às comunidades.
+        </p>
+    </div>
+
+    <div class="team-grid" id="teamGrid"></div>
+</main>
+
+<footer class="site-footer">
+    <p>© 2026 Eyes to Earth | Community Workshops</p>
+    <p>Ciência e tecnologia ao serviço das comunidades.</p>
+</footer>
+
+<script src="js/script.js"></script>
+<script src="js/team.js"></script>
 </body>
 </html>
