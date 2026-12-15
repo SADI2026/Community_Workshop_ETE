@@ -1,13 +1,118 @@
+
 <!DOCTYPE html>
 <html lang="pt">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Galeria | Community Workshop ETE</title>
-  <link rel="stylesheet" href="css/styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria | Eyes to Earth</title>
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <!-- Conteúdo da página: Galeria -->
-  <script src="js/script.js"></script>
+
+<header class="site-header">
+    <a href="index.html" class="logo">EYES <span>TO EARTH</span></a>
+    <nav class="main-nav">
+        <a href="index.html">Início</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="plataforma.html">Plataforma</a>
+        <a href="equipa.html">Equipa</a>
+        <a href="galeria.html">Galeria</a>
+        <a href="materiais.html">Materiais</a>
+        <a href="contactos.html">Contactos</a>
+    </nav>
+    <select id="languageSelector">
+        <option value="pt">PT</option>
+        <option value="en">EN</option>
+        <option value="fr">FR</option>
+    </select>
+</header>
+
+<section class="page-banner">
+    <p class="eyebrow">EYES TO EARTH</p>
+    <h1>Galeria de Actividades</h1>
+    <p>Momentos, experiências e aprendizagens dos nossos workshops.</p>
+</section>
+
+<main class="content-section container">
+
+    <div class="section-heading">
+        <h2>Fotografias dos Workshops</h2>
+        <p class="section-text">Registos das actividades e dos participantes.</p>
+    </div>
+
+    <div class="gallery-grid" id="photoGallery"></div>
+
+    <div class="section-heading" style="margin-top:75px;">
+        <h2>Vídeos dos Workshops</h2>
+        <p class="section-text">Veja alguns dos momentos vividos durante as actividades.</p>
+    </div>
+
+    <div class="gallery-grid" id="videoGallery"></div>
+
+</main>
+
+<footer class="site-footer">
+    <p>© 2026 Eyes to Earth | Community Workshops</p>
+    <p>Ciência e tecnologia ao serviço das comunidades.</p>
+</footer>
+
+<script src="js/script.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+
+    const photoGallery = document.getElementById("photoGallery");
+    const videoGallery = document.getElementById("videoGallery");
+
+    // Fotografias numeradas de 1 a 36
+    for (let i = 1; i <= 36; i++) {
+        const item = document.createElement("div");
+        item.className = "gallery-item";
+
+        const img = document.createElement("img");
+        img.src = `assets/images/workshop/${i}.jpg`;
+        img.alt = `Fotografia do workshop ${i}`;
+        img.loading = "lazy";
+        img.onerror = function() {
+            item.remove();
+        };
+
+        const caption = document.createElement("p");
+        caption.textContent = `Workshop — Fotografia ${i}`;
+
+        item.appendChild(img);
+        item.appendChild(caption);
+        photoGallery.appendChild(item);
+    }
+
+    // Vídeos numerados de 1 a 14
+    for (let i = 1; i <= 14; i++) {
+        const item = document.createElement("div");
+        item.className = "gallery-item";
+
+        const video = document.createElement("video");
+        video.controls = true;
+        video.preload = "none";
+
+        const source = document.createElement("source");
+        source.src = `assets/videos/workshop/${i}.mp4`;
+        source.type = "video/mp4";
+
+        video.appendChild(source);
+
+        video.onerror = function() {
+            item.remove();
+        };
+
+        const caption = document.createElement("p");
+        caption.textContent = `Workshop — Vídeo ${i}`;
+
+        item.appendChild(video);
+        item.appendChild(caption);
+        videoGallery.appendChild(item);
+    }
+
+});
+</script>
+
 </body>
 </html>
