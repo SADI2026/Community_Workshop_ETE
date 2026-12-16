@@ -4,94 +4,104 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Galeria de fotografias e vídeos dos workshops Eyes to Earth.">
     <title>Galeria | Eyes to Earth</title>
     <link rel="stylesheet" href="css/styles.css">
 </head>
+
 <body>
 
 <header class="site-header">
-    <a href="index.html" class="logo">EYES <span>TO EARTH</span></a>
-    <nav class="main-nav">
-        <a href="index.html">Início</a>
-        <a href="sobre.html">Sobre</a>
-        <a href="plataforma.html">Plataforma</a>
-        <a href="equipa.html">Equipa</a>
-        <a href="galeria.html">Galeria</a>
-        <a href="materiais.html">Materiais</a>
-        <a href="contactos.html">Contactos</a>
-    </nav>
-    <select id="languageSelector">
-        <option value="pt">PT</option>
-        <option value="en">EN</option>
-        <option value="fr">FR</option>
-    </select>
+    <div class="container">
+        <a href="index.html" class="logo">EYES TO EARTH</a>
+
+        <nav class="main-nav">
+            <a href="index.html">Início</a>
+            <a href="sobre.html">Sobre</a>
+            <a href="plataforma.html">Plataforma</a>
+            <a href="equipa.html">Equipa</a>
+            <a href="experiencia.html">Workshops</a>
+            <a href="galeria.html">Galeria</a>
+            <a href="materiais.html">Materiais</a>
+            <a href="contactos.html">Contactos</a>
+        </nav>
+    </div>
 </header>
 
-<section class="page-banner">
-    <p class="eyebrow">EYES TO EARTH</p>
-    <h1>Galeria de Actividades</h1>
-    <p>Momentos, experiências e aprendizagens dos nossos workshops.</p>
-</section>
+<main>
 
-<main class="content-section container">
+    <section class="page-banner">
+        <div class="container">
+            <h1>Galeria</h1>
+            <p>Momentos, experiências e aprendizagens dos workshops Eyes to Earth.</p>
+        </div>
+    </section>
 
-    <div class="section-heading">
-        <h2>Fotografias dos Workshops</h2>
-        <p class="section-text">Registos das actividades e dos participantes.</p>
-    </div>
+    <section class="section">
+        <div class="container">
 
-    <div class="gallery-grid" id="photoGallery"></div>
+            <div class="section-heading">
+                <h2>Fotografias dos Workshops</h2>
+                <p>Explore os momentos das nossas actividades.</p>
+            </div>
 
-    <div class="section-heading" style="margin-top:75px;">
-        <h2>Vídeos dos Workshops</h2>
-        <p class="section-text">Veja alguns dos momentos vividos durante as actividades.</p>
-    </div>
+            <div class="gallery-grid" id="photoGallery"></div>
 
-    <div class="gallery-grid" id="videoGallery"></div>
+            <div class="section-heading">
+                <h2>Vídeos dos Workshops</h2>
+                <p>Assista aos registos das nossas actividades.</p>
+            </div>
+
+            <div class="gallery-grid" id="videoGallery"></div>
+
+        </div>
+    </section>
 
 </main>
 
 <footer class="site-footer">
-    <p>© 2026 Eyes to Earth | Community Workshops</p>
-    <p>Ciência e tecnologia ao serviço das comunidades.</p>
+    <div class="container">
+        <p>© 2026 Eyes to Earth. Todos os direitos reservados.</p>
+        <p>Observação da Terra · Inteligência Artificial · Ciência</p>
+    </div>
 </footer>
 
 <script src="js/script.js"></script>
+
 <script>
-document.addEventListener("DOMContentLoaded", function() {
+document.addEventListener("DOMContentLoaded", function () {
 
     const photoGallery = document.getElementById("photoGallery");
     const videoGallery = document.getElementById("videoGallery");
 
-    // Fotografias numeradas de 1 a 36
+    // CARREGAR 36 FOTOGRAFIAS (.jpeg)
     for (let i = 1; i <= 36; i++) {
-        const item = document.createElement("div");
-        item.className = "gallery-item";
 
-        const img = document.createElement("img");
-        img.src = `assets/images/workshop/${i}.jpg`;
-        img.alt = `Fotografia do workshop ${i}`;
-        img.loading = "lazy";
-        img.onerror = function() {
-            item.remove();
+        const card = document.createElement("div");
+        card.className = "gallery-item";
+
+        const image = document.createElement("img");
+        image.src = `assets/images/workshop/${i}.jpeg`;
+        image.alt = `Workshop Eyes to Earth - Fotografia ${i}`;
+        image.loading = "lazy";
+
+        image.onerror = function () {
+            card.remove();
         };
 
-        const caption = document.createElement("p");
-        caption.textContent = `Workshop — Fotografia ${i}`;
-
-        item.appendChild(img);
-        item.appendChild(caption);
-        photoGallery.appendChild(item);
+        card.appendChild(image);
+        photoGallery.appendChild(card);
     }
 
-    // Vídeos numerados de 1 a 14
+    // CARREGAR 14 VÍDEOS (.mp4)
     for (let i = 1; i <= 14; i++) {
-        const item = document.createElement("div");
-        item.className = "gallery-item";
+
+        const card = document.createElement("div");
+        card.className = "gallery-item";
 
         const video = document.createElement("video");
         video.controls = true;
-        video.preload = "none";
+        video.preload = "metadata";
 
         const source = document.createElement("source");
         source.src = `assets/videos/workshop/${i}.mp4`;
@@ -99,16 +109,12 @@ document.addEventListener("DOMContentLoaded", function() {
 
         video.appendChild(source);
 
-        video.onerror = function() {
-            item.remove();
+        video.onerror = function () {
+            card.remove();
         };
 
-        const caption = document.createElement("p");
-        caption.textContent = `Workshop — Vídeo ${i}`;
-
-        item.appendChild(video);
-        item.appendChild(caption);
-        videoGallery.appendChild(item);
+        card.appendChild(video);
+        videoGallery.appendChild(card);
     }
 
 });
