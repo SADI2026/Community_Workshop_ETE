@@ -1,187 +1,268 @@
 
+
 <!DOCTYPE html>
 <html lang="pt">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Eyes to Earth - Workshops comunitários de observação da Terra, inteligência artificial, monitorização da água e astronomia.">
-    <title>Eyes to Earth | Community Workshops</title>
+    <meta name="description" content="EYES TO EARTH: tecnologia espacial e inteligência artificial para a monitorização dos recursos hídricos do Rio Incomáti, em Marracuene, Moçambique.">
+    <title>EYES TO EARTH | Observação da Terra e Recursos Hídricos</title>
     <link rel="stylesheet" href="css/styles.css">
+
+    <style>
+        .hero-ete {
+            background: linear-gradient(120deg, #073d2b, #176b45);
+            color: white;
+            padding: 90px 20px;
+            text-align: center;
+        }
+        .hero-ete h1 {
+            font-size: clamp(38px, 6vw, 66px);
+            letter-spacing: 3px;
+            margin-bottom: 18px;
+        }
+        .hero-ete p {
+            max-width: 800px;
+            margin: 0 auto 25px;
+            line-height: 1.8;
+            font-size: 17px;
+        }
+        .location-section, .intro-section {
+            padding: 65px 20px;
+        }
+        .location-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 18px;
+            margin-top: 30px;
+        }
+        .location-item {
+            background: #f2f7f3;
+            border: 1px solid #dce8df;
+            border-radius: 12px;
+            padding: 22px;
+        }
+        .location-item span {
+            display: block;
+            color: #64746a;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+        .location-item strong {
+            color: #104a32;
+            font-size: 17px;
+        }
+        .coordinates {
+            background: #104a32;
+            color: white;
+            border-radius: 12px;
+            padding: 25px;
+            margin-top: 22px;
+        }
+        .coordinates p {
+            margin: 8px 0;
+        }
+        .intro-section p {
+            line-height: 1.9;
+            color: #52645a;
+        }
+        .home-actions {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 25px;
+        }
+        .home-actions a {
+            display: inline-block;
+            padding: 13px 24px;
+            border-radius: 7px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .home-primary {
+            background: white;
+            color: #104a32;
+        }
+        .home-secondary {
+            border: 1px solid white;
+            color: white;
+        }
+        @media(max-width:600px) {
+            .hero-ete { padding: 65px 18px; }
+            .hero-ete p { font-size: 15px; }
+        }
+    </style>
 </head>
+
 <body>
 
 <header class="site-header">
-    <a href="index.html" class="logo">EYES <span>TO EARTH</span></a>
-
-    <nav class="main-nav">
-        <a href="index.html" data-pt="Início" data-en="Home" data-fr="Accueil">Início</a>
-        <a href="sobre.html" data-pt="Sobre" data-en="About" data-fr="À propos">Sobre</a>
-        <a href="plataforma.html" data-pt="Plataforma" data-en="Platform" data-fr="Plateforme">Plataforma</a>
-        <a href="equipa.html" data-pt="Equipa" data-en="Team" data-fr="Équipe">Equipa</a>
-        <a href="galeria.html" data-pt="Galeria" data-en="Gallery" data-fr="Galerie">Galeria</a>
-        <a href="materiais.html" data-pt="Materiais" data-en="Materials" data-fr="Matériel">Materiais</a>
-        <a href="contactos.html" data-pt="Contactos" data-en="Contact" data-fr="Contact">Contactos</a>
-    </nav>
-
-    <select id="languageSelector" aria-label="Select language">
-        <option value="pt">PT</option>
-        <option value="en">EN</option>
-        <option value="fr">FR</option>
-    </select>
+    <div class="container">
+        <a href="index.html" class="logo">EYES TO EARTH</a>
+        <nav class="main-nav">
+            <a href="index.html">Início</a>
+            <a href="sobre.html">Sobre</a>
+            <a href="plataforma.html">Plataforma</a>
+            <a href="equipa.html">Equipa</a>
+            <a href="experiencia.html">Workshops</a>
+            <a href="galeria.html">Galeria</a>
+            <a href="materiais.html">Materiais</a>
+            <a href="agradecimentos.html">Agradecimentos</a>
+            <a href="contactos.html">Contactos</a>
+        </nav>
+    </div>
 </header>
 
 <main>
-    <section class="hero">
-        <div class="hero-content">
-            <p class="eyebrow"
-               data-pt="CIÊNCIA • TECNOLOGIA • COMUNIDADE"
-               data-en="SCIENCE • TECHNOLOGY • COMMUNITY"
-               data-fr="SCIENCE • TECHNOLOGIE • COMMUNAUTÉ">
-                CIÊNCIA • TECNOLOGIA • COMUNIDADE
-            </p>
 
-            <h1 data-pt="Olhar a Terra. Compreender o nosso futuro."
-                data-en="Seeing Earth. Understanding our future."
-                data-fr="Observer la Terre. Comprendre notre avenir.">
-                Olhar a Terra. Compreender o nosso futuro.
-            </h1>
-
-            <p class="hero-description"
-               data-pt="Uma iniciativa que aproxima a ciência, a observação da Terra e a tecnologia das comunidades, promovendo conhecimento, inovação e soluções para os desafios ambientais."
-               data-en="An initiative bringing science, Earth observation and technology closer to communities, promoting knowledge, innovation and solutions to environmental challenges."
-               data-fr="Une initiative qui rapproche la science, l'observation de la Terre et la technologie des communautés, en promouvant la connaissance, l'innovation et des solutions aux défis environnementaux.">
-                Uma iniciativa que aproxima a ciência, a observação da Terra e a tecnologia das comunidades, promovendo conhecimento, inovação e soluções para os desafios ambientais.
-            </p>
-
-            <div class="hero-buttons">
-                <a href="sobre.html" class="btn btn-primary"
-                   data-pt="Conheça o projecto"
-                   data-en="Discover the project"
-                   data-fr="Découvrir le projet">
-                    Conheça o projecto
-                </a>
-
-                <a href="galeria.html" class="btn btn-outline"
-                   data-pt="Ver actividades"
-                   data-en="View activities"
-                   data-fr="Voir les activités">
-                    Ver actividades
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <section class="intro-section container">
-        <div class="section-heading">
-            <p class="eyebrow">EYES TO EARTH</p>
-            <h2 data-pt="Conhecimento que transforma comunidades"
-                data-en="Knowledge that transforms communities"
-                data-fr="Le savoir qui transforme les communautés">
-                Conhecimento que transforma comunidades
-            </h2>
-        </div>
-
-        <p class="section-text"
-           data-pt="Através de workshops práticos, demonstrações e ferramentas digitais, exploramos como os dados de satélite, a inteligência artificial e a ciência podem contribuir para a monitorização dos recursos hídricos, a prevenção de cheias e a divulgação científica."
-           data-en="Through practical workshops, demonstrations and digital tools, we explore how satellite data, artificial intelligence and science can contribute to water resource monitoring, flood prevention and science communication."
-           data-fr="Grâce à des ateliers pratiques, des démonstrations et des outils numériques, nous explorons comment les données satellitaires, l'intelligence artificielle et la science peuvent contribuer au suivi des ressources en eau, à la prévention des inondations et à la vulgarisation scientifique.">
-            Através de workshops práticos, demonstrações e ferramentas digitais, exploramos como os dados de satélite, a inteligência artificial e a ciência podem contribuir para a monitorização dos recursos hídricos, a prevenção de cheias e a divulgação científica.
-        </p>
-    </section>
-
-    <section class="highlights">
+    <section class="hero-ete">
         <div class="container">
-            <div class="section-heading">
-                <p class="eyebrow"
-                   data-pt="AS NOSSAS ACTIVIDADES"
-                   data-en="OUR ACTIVITIES"
-                   data-fr="NOS ACTIVITÉS">AS NOSSAS ACTIVIDADES</p>
-                <h2 data-pt="Explorar. Aprender. Inovar."
-                    data-en="Explore. Learn. Innovate."
-                    data-fr="Explorer. Apprendre. Innover.">
-                    Explorar. Aprender. Inovar.
-                </h2>
-            </div>
+            <p>OBSERVAÇÃO DA TERRA · INTELIGÊNCIA ARTIFICIAL · ÁGUA</p>
 
-            <div class="feature-grid">
-                <article class="feature-card">
-                    <div class="feature-icon">🌍</div>
-                    <h3 data-pt="Observação da Terra"
-                        data-en="Earth Observation"
-                        data-fr="Observation de la Terre">Observação da Terra</h3>
-                    <p data-pt="Utilização de imagens de satélite para compreender o ambiente e os recursos naturais."
-                       data-en="Using satellite imagery to understand the environment and natural resources."
-                       data-fr="Utilisation d'images satellitaires pour comprendre l'environnement et les ressources naturelles.">
-                        Utilização de imagens de satélite para compreender o ambiente e os recursos naturais.
-                    </p>
-                </article>
+            <h1>EYES TO EARTH</h1>
 
-                <article class="feature-card">
-                    <div class="feature-icon">🤖</div>
-                    <h3 data-pt="Inteligência Artificial"
-                        data-en="Artificial Intelligence"
-                        data-fr="Intelligence Artificielle">Inteligência Artificial</h3>
-                    <p data-pt="Exploração de ferramentas de IA e aprendizagem automática para análise de dados ambientais."
-                       data-en="Exploring AI and machine learning tools for environmental data analysis."
-                       data-fr="Exploration des outils d'IA et d'apprentissage automatique pour l'analyse des données environnementales.">
-                        Exploração de ferramentas de IA e aprendizagem automática para análise de dados ambientais.
-                    </p>
-                </article>
+            <p>
+                Da observação do espaço à compreensão dos recursos hídricos.
+                Uma iniciativa multidisciplinar que integra tecnologia
+                espacial, ciência de dados e inteligência artificial para
+                apoiar a monitorização da água e fortalecer a resiliência
+                das comunidades.
+            </p>
 
-                <article class="feature-card">
-                    <div class="feature-icon">💧</div>
-                    <h3 data-pt="Monitorização da Água"
-                        data-en="Water Monitoring"
-                        data-fr="Surveillance de l'eau">Monitorização da Água</h3>
-                    <p data-pt="Tecnologia para acompanhar os recursos hídricos e apoiar a prevenção de cheias."
-                       data-en="Technology to monitor water resources and support flood prevention."
-                       data-fr="Technologie pour surveiller les ressources en eau et soutenir la prévention des inondations.">
-                        Tecnologia para acompanhar os recursos hídricos e apoiar a prevenção de cheias.
-                    </p>
-                </article>
-
-                <article class="feature-card">
-                    <div class="feature-icon">🔭</div>
-                    <h3 data-pt="Astronomia"
-                        data-en="Astronomy"
-                        data-fr="Astronomie">Astronomia</h3>
-                    <p data-pt="Descoberta do Universo através de actividades práticas e divulgação científica."
-                       data-en="Discovering the Universe through practical activities and science communication."
-                       data-fr="Découvrir l'Univers grâce à des activités pratiques et à la vulgarisation scientifique.">
-                        Descoberta do Universo através de actividades práticas e divulgação científica.
-                    </p>
-                </article>
+            <div class="home-actions">
+                <a href="sobre.html" class="home-primary">Conheça o projecto</a>
+                <a href="plataforma.html" class="home-secondary">Aceder à plataforma</a>
             </div>
         </div>
     </section>
 
-    <section class="cta-section container">
-        <h2 data-pt="A ciência começa com a curiosidade."
-            data-en="Science begins with curiosity."
-            data-fr="La science commence par la curiosité.">
-            A ciência começa com a curiosidade.
-        </h2>
-        <p data-pt="Descubra as nossas actividades, conheça a equipa e explore os resultados dos workshops."
-           data-en="Discover our activities, meet the team and explore the workshop outcomes."
-           data-fr="Découvrez nos activités, rencontrez l'équipe et explorez les résultats des ateliers.">
-            Descubra as nossas actividades, conheça a equipa e explore os resultados dos workshops.
-        </p>
-        <a href="experiencia.html" class="btn btn-primary"
-           data-pt="Explorar workshops"
-           data-en="Explore workshops"
-           data-fr="Explorer les ateliers">Explorar workshops</a>
+    <section class="location-section">
+        <div class="container">
+
+            <div class="section-heading">
+                <p>ÁREA DE ESTUDO</p>
+                <h2>Localização Geográfica</h2>
+                <p>
+                    O projecto EYES TO EARTH tem como área de interesse
+                    o Rio Incomáti, na região de Marracuene, no sul
+                    de Moçambique.
+                </p>
+            </div>
+
+            <div class="location-grid">
+
+                <div class="location-item">
+                    <span>País</span>
+                    <strong>República de Moçambique</strong>
+                </div>
+
+                <div class="location-item">
+                    <span>Província</span>
+                    <strong>Maputo</strong>
+                </div>
+
+                <div class="location-item">
+                    <span>Cidade / Localidade</span>
+                    <strong>Vila de Marracuene</strong>
+                </div>
+
+                <div class="location-item">
+                    <span>Distrito</span>
+                    <strong>Marracuene</strong>
+                </div>
+
+                <div class="location-item">
+                    <span>Área de estudo</span>
+                    <strong>Rio Incomáti</strong>
+                </div>
+
+            </div>
+
+            <div class="coordinates">
+                <h3>Coordenadas Geográficas de Referência</h3>
+                <p><strong>Latitude:</strong> 25°43′57″ S</p>
+                <p><strong>Longitude:</strong> 32°40′56″ E</p>
+                <p><strong>Formato decimal:</strong> -25.7325, 32.6822</p>
+                <p>
+                    <small>
+                        Coordenadas aproximadas de referência de um ponto
+                        de estudo no Rio Incomáti, em Marracuene.
+                    </small>
+                </p>
+            </div>
+
+            <div style="margin-top:25px; text-align:center;">
+                <a
+                    href="https://www.google.com/maps?q=-25.7325,32.6822"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn-primary">
+                    Ver localização no Google Maps
+                </a>
+            </div>
+
+        </div>
     </section>
+
+    <section class="intro-section">
+        <div class="container">
+
+            <div class="section-heading">
+                <h2>Ciência e Tecnologia ao Serviço da Água</h2>
+            </div>
+
+            <p>
+                Os recursos hídricos desempenham um papel essencial na
+                sustentabilidade ambiental, na segurança alimentar e
+                no desenvolvimento das comunidades. No entanto, a sua
+                gestão enfrenta desafios associados às alterações
+                climáticas, às cheias, à variabilidade da disponibilidade
+                de água e à necessidade de informação actualizada.
+            </p>
+
+            <p>
+                O EYES TO EARTH procura aproximar a ciência e a sociedade
+                através da utilização de imagens de satélite, ferramentas
+                de observação da Terra, análise de dados e inteligência
+                artificial. A iniciativa pretende demonstrar como estas
+                tecnologias podem apoiar a compreensão das condições
+                ambientais do Rio Incomáti e contribuir para decisões
+                mais informadas.
+            </p>
+
+            <p>
+                Através da formação, da colaboração interdisciplinar e
+                da partilha de conhecimento, procuramos incentivar uma
+                nova geração de jovens capazes de utilizar a ciência
+                e a tecnologia para responder aos desafios locais.
+            </p>
+
+            <div class="home-actions">
+                <a href="equipa.html" class="btn btn-primary">Conheça a equipa</a>
+                <a href="experiencia.html" class="btn btn-primary">Explore as actividades</a>
+            </div>
+
+        </div>
+    </section>
+
 </main>
 
 <footer class="site-footer">
-    <p>© 2026 Eyes to Earth | Community Workshops</p>
-    <p data-pt="Ciência e tecnologia ao serviço das comunidades."
-       data-en="Science and technology serving communities."
-       data-fr="La science et la technologie au service des communautés.">
-        Ciência e tecnologia ao serviço das comunidades.
-    </p>
+    <div class="container">
+        <h3>EYES TO EARTH</h3>
+        <p>
+            Observação da Terra e Inteligência Artificial para a
+            monitorização sustentável dos recursos hídricos.
+        </p>
+        <p>Rio Incomáti · Marracuene · Moçambique</p>
+        <p>© 2026 EYES TO EARTH. Todos os direitos reservados.</p>
+    </div>
 </footer>
 
 <script src="js/script.js"></script>
+
 </body>
 </html>
