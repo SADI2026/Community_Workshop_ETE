@@ -7,159 +7,6 @@
     <meta name="description" content="Galeria do terceiro workshop EYES TO EARTH em Marracuene.">
     <title>Galeria | EYES TO EARTH</title>
     <link rel="stylesheet" href="css/styles.css">
-
-    <style>
-        .gallery-intro {
-            text-align: center;
-            max-width: 760px;
-            margin: 0 auto 35px;
-        }
-
-        .gallery-intro p {
-            line-height: 1.8;
-        }
-
-        .gallery-grid {
-            display: grid;
-            grid-template-columns: repeat(3, minmax(0, 1fr));
-            gap: 18px;
-        }
-
-        .gallery-item {
-            position: relative;
-            overflow: hidden;
-            border-radius: 14px;
-            background: #eaf2ed;
-            cursor: pointer;
-            aspect-ratio: 4 / 3;
-            border: 0;
-            padding: 0;
-            width: 100%;
-        }
-
-        .gallery-item img {
-            display: block;
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            transition: transform 0.4s ease;
-        }
-
-        .gallery-item:hover img {
-            transform: scale(1.07);
-        }
-
-        .gallery-item::after {
-            content: "Ver fotografia";
-            position: absolute;
-            inset: auto 0 0;
-            padding: 24px 12px 12px;
-            color: white;
-            text-align: center;
-            font-size: 14px;
-            background: linear-gradient(transparent, rgba(0,0,0,.65));
-            opacity: 0;
-            transition: opacity .3s ease;
-        }
-
-        .gallery-item:hover::after {
-            opacity: 1;
-        }
-
-        .gallery-lightbox {
-            display: none;
-            position: fixed;
-            z-index: 9999;
-            inset: 0;
-            background: rgba(0, 0, 0, .93);
-            align-items: center;
-            justify-content: center;
-            padding: 55px 20px;
-        }
-
-        .gallery-lightbox.active {
-            display: flex;
-        }
-
-        .gallery-lightbox img {
-            max-width: 90%;
-            max-height: 85vh;
-            object-fit: contain;
-            border-radius: 8px;
-        }
-
-        .lightbox-close,
-        .lightbox-prev,
-        .lightbox-next {
-            position: absolute;
-            color: white;
-            background: rgba(255,255,255,.15);
-            border: none;
-            cursor: pointer;
-            border-radius: 50%;
-            width: 44px;
-            height: 44px;
-            font-size: 25px;
-        }
-
-        .lightbox-close {
-            top: 18px;
-            right: 22px;
-        }
-
-        .lightbox-prev {
-            left: 18px;
-        }
-
-        .lightbox-next {
-            right: 18px;
-        }
-
-        .gallery-counter {
-            position: absolute;
-            bottom: 18px;
-            color: white;
-            font-size: 14px;
-        }
-
-        .gallery-video-note {
-            margin-top: 45px;
-            padding: 25px;
-            border-radius: 16px;
-            background: #edf6f0;
-            text-align: center;
-        }
-
-        @media (max-width: 800px) {
-            .gallery-grid {
-                grid-template-columns: repeat(2, minmax(0, 1fr));
-                gap: 12px;
-            }
-        }
-
-        @media (max-width: 480px) {
-            .gallery-grid {
-                grid-template-columns: 1fr 1fr;
-                gap: 8px;
-            }
-
-            .gallery-item {
-                border-radius: 9px;
-            }
-
-            .gallery-lightbox img {
-                max-width: 100%;
-            }
-
-            .lightbox-prev {
-                left: 5px;
-            }
-
-            .lightbox-next {
-                right: 5px;
-            }
-        }
-    </style>
 </head>
 
 <body>
@@ -198,24 +45,31 @@
                 <p>
                     No dia 5 de dezembro de 2026, a equipa EYES TO EARTH
                     esteve na Escola Secundária Gwaza Muthini, em Marracuene,
-                    para partilhar conhecimentos sobre observação da Terra,
-                    astronomia e o uso de tecnologias espaciais na monitorização
-                    dos recursos hídricos.
+                    para partilhar conhecimentos sobre astronomia, observação
+                    da Terra e tecnologias espaciais.
                 </p>
                 <p>
-                    Estes registos mostram alguns dos momentos de aprendizagem,
-                    demonstrações e interação com a comunidade.
+                    Estes registos mostram momentos de aprendizagem,
+                    demonstrações da plataforma e interação com a comunidade.
                 </p>
             </div>
 
             <div class="gallery-grid" id="galleryGrid"></div>
 
             <div class="gallery-video-note">
-                <h3>Vídeos do Workshop</h3>
+                <h2>Vídeos do Workshop 3</h2>
                 <p>
-                    Os vídeos deste workshop serão apresentados nesta secção
-                    assim que forem adicionados os respetivos ficheiros.
+                    Reviva os momentos do workshop através dos vídeos
+                    disponibilizados no nosso Google Drive.
                 </p>
+
+                <a
+                    href="https://drive.google.com/drive/folders/1O6ZUOKUe4ozDyOc8YyZrSQ9qCXJ3fg1C?usp=drive_link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-primary">
+                    Assistir aos vídeos do Workshop 3
+                </a>
             </div>
 
         </div>
