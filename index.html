@@ -1,47 +1,82 @@
 
-
 <!DOCTYPE html>
 <html lang="pt">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <meta name="description" content="EYES TO EARTH: tecnologia espacial e inteligência artificial para a monitorização dos recursos hídricos do Rio Incomáti, em Marracuene, Moçambique.">
-    <title>EYES TO EARTH | Observação da Terra e Recursos Hídricos</title>
+
+    <title>EYES TO EARTH | Water Resources Monitoring System</title>
+
     <link rel="stylesheet" href="css/styles.css">
 
     <style>
+        /* =========================================
+           PRIMEIRA PÁGINA — EYES TO EARTH
+           ========================================= */
+
         .hero-ete {
             background: linear-gradient(120deg, #073d2b, #176b45);
-            color: white;
-            padding: 90px 20px;
+            color: #ffffff !important;
+            padding: 100px 20px;
             text-align: center;
         }
+
+        /* TODOS OS TEXTOS DO FUNDO VERDE EM BRANCO */
+
+        .hero-ete,
+        .hero-ete *,
+        .hero-ete h1,
+        .hero-ete h2,
+        .hero-ete h3,
+        .hero-ete p,
+        .hero-ete span {
+            color: #ffffff !important;
+        }
+
         .hero-ete h1 {
             font-size: clamp(38px, 6vw, 66px);
             letter-spacing: 3px;
-            margin-bottom: 18px;
+            font-weight: 900;
+            margin: 20px 0;
         }
-        .hero-ete p {
+
+        .hero-ete .hero-subtitle {
+            font-size: 21px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            margin-bottom: 22px;
+        }
+
+        .hero-ete .hero-description {
             max-width: 800px;
             margin: 0 auto 25px;
-            line-height: 1.8;
+            line-height: 1.9;
             font-size: 17px;
         }
-        .location-section, .intro-section {
+
+        .location-section,
+        .intro-section {
             padding: 65px 20px;
         }
+
+        /* LOCALIZAÇÃO */
+
         .location-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
             gap: 18px;
             margin-top: 30px;
         }
+
         .location-item {
             background: #f2f7f3;
             border: 1px solid #dce8df;
             border-radius: 12px;
             padding: 22px;
         }
+
         .location-item span {
             display: block;
             color: #64746a;
@@ -50,24 +85,42 @@
             letter-spacing: 1px;
             margin-bottom: 8px;
         }
+
         .location-item strong {
             color: #104a32;
             font-size: 17px;
         }
+
+        /* COORDENADAS */
+
         .coordinates {
             background: #104a32;
-            color: white;
+            color: #ffffff !important;
             border-radius: 12px;
             padding: 25px;
             margin-top: 22px;
         }
+
+        .coordinates h3,
+        .coordinates p,
+        .coordinates strong,
+        .coordinates small {
+            color: #ffffff !important;
+        }
+
         .coordinates p {
             margin: 8px 0;
         }
+
+        /* TEXTO DA INTRODUÇÃO */
+
         .intro-section p {
             line-height: 1.9;
-            color: #52645a;
+            color: #222222;
         }
+
+        /* BOTÕES */
+
         .home-actions {
             display: flex;
             justify-content: center;
@@ -75,33 +128,82 @@
             flex-wrap: wrap;
             margin-top: 25px;
         }
+
         .home-actions a {
             display: inline-block;
             padding: 13px 24px;
             border-radius: 7px;
             text-decoration: none;
             font-weight: bold;
+            transition: all .3s ease;
         }
+
         .home-primary {
-            background: white;
-            color: #104a32;
+            background: #ffffff;
+            color: #104a32 !important;
+            border: 1px solid #ffffff;
         }
+
+        .home-primary:hover {
+            background: #e7f4eb;
+            color: #104a32 !important;
+            transform: translateY(-3px);
+        }
+
         .home-secondary {
-            border: 1px solid white;
-            color: white;
+            background: transparent;
+            border: 1px solid #ffffff;
+            color: #ffffff !important;
         }
-        @media(max-width:600px) {
-            .hero-ete { padding: 65px 18px; }
-            .hero-ete p { font-size: 15px; }
+
+        .home-secondary:hover {
+            background: #ffffff;
+            color: #104a32 !important;
+            transform: translateY(-3px);
+        }
+
+        /* RESPONSIVIDADE */
+
+        @media(max-width: 600px) {
+            .hero-ete {
+                padding: 70px 18px;
+            }
+
+            .hero-ete h1 {
+                font-size: 38px;
+            }
+
+            .hero-ete .hero-subtitle {
+                font-size: 16px;
+            }
+
+            .hero-ete .hero-description {
+                font-size: 15px;
+            }
+
+            .home-actions {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .home-actions a {
+                width: 100%;
+                max-width: 280px;
+                text-align: center;
+            }
         }
     </style>
 </head>
 
 <body>
 
+<!-- CABEÇALHO -->
+
 <header class="site-header">
     <div class="container">
+
         <a href="index.html" class="logo">EYES TO EARTH</a>
+
         <nav class="main-nav">
             <a href="index.html">Início</a>
             <a href="sobre.html">Sobre</a>
@@ -113,18 +215,25 @@
             <a href="agradecimentos.html">Agradecimentos</a>
             <a href="contactos.html">Contactos</a>
         </nav>
+
     </div>
 </header>
 
 <main>
 
+    <!-- PRIMEIRA SECÇÃO: APRESENTAÇÃO -->
+
     <section class="hero-ete">
+
         <div class="container">
-            <p>OBSERVAÇÃO DA TERRA · INTELIGÊNCIA ARTIFICIAL · ÁGUA</p>
+
+            <p class="hero-subtitle">
+                Water Resources Monitoring System
+            </p>
 
             <h1>EYES TO EARTH</h1>
 
-            <p>
+            <p class="hero-description">
                 Da observação do espaço à compreensão dos recursos hídricos.
                 Uma iniciativa multidisciplinar que integra tecnologia
                 espacial, ciência de dados e inteligência artificial para
@@ -133,23 +242,40 @@
             </p>
 
             <div class="home-actions">
-                <a href="sobre.html" class="home-primary">Conheça o projecto</a>
-                <a href="plataforma.html" class="home-secondary">Aceder à plataforma</a>
+
+                <a href="sobre.html" class="home-primary">
+                    Conheça o projecto
+                </a>
+
+                <a href="plataforma.html" class="home-secondary">
+                    Aceder à plataforma
+                </a>
+
             </div>
+
         </div>
+
     </section>
 
+
+    <!-- LOCALIZAÇÃO GEOGRÁFICA -->
+
     <section class="location-section">
+
         <div class="container">
 
             <div class="section-heading">
+
                 <p>ÁREA DE ESTUDO</p>
+
                 <h2>Localização Geográfica</h2>
+
                 <p>
                     O projecto EYES TO EARTH tem como área de interesse
                     o Rio Incomáti, na região de Marracuene, no sul
                     de Moçambique.
                 </p>
+
             </div>
 
             <div class="location-grid">
@@ -181,37 +307,62 @@
 
             </div>
 
+            <!-- COORDENADAS -->
+
             <div class="coordinates">
+
                 <h3>Coordenadas Geográficas de Referência</h3>
-                <p><strong>Latitude:</strong> 25°43′57″ S</p>
-                <p><strong>Longitude:</strong> 32°40′56″ E</p>
-                <p><strong>Formato decimal:</strong> -25.7325, 32.6822</p>
+
+                <p>
+                    <strong>Latitude:</strong> 25°43′57″ S
+                </p>
+
+                <p>
+                    <strong>Longitude:</strong> 32°40′56″ E
+                </p>
+
+                <p>
+                    <strong>Formato decimal:</strong> -25.7325, 32.6822
+                </p>
+
                 <p>
                     <small>
                         Coordenadas aproximadas de referência de um ponto
                         de estudo no Rio Incomáti, em Marracuene.
                     </small>
                 </p>
+
             </div>
 
             <div style="margin-top:25px; text-align:center;">
+
                 <a
                     href="https://www.google.com/maps?q=-25.7325,32.6822"
                     target="_blank"
-                    rel="noopener"
+                    rel="noopener noreferrer"
                     class="btn btn-primary">
+
                     Ver localização no Google Maps
+
                 </a>
+
             </div>
 
         </div>
+
     </section>
 
+
+    <!-- CIÊNCIA E TECNOLOGIA -->
+
     <section class="intro-section">
+
         <div class="container">
 
             <div class="section-heading">
+
                 <h2>Ciência e Tecnologia ao Serviço da Água</h2>
+
             </div>
 
             <p>
@@ -241,28 +392,44 @@
             </p>
 
             <div class="home-actions">
-                <a href="equipa.html" class="btn btn-primary">Conheça a equipa</a>
-                <a href="experiencia.html" class="btn btn-primary">Explore as actividades</a>
+
+                <a href="equipa.html" class="btn btn-primary">
+                    Conheça a equipa
+                </a>
+
+                <a href="experiencia.html" class="btn btn-primary">
+                    Explore as actividades
+                </a>
+
             </div>
 
         </div>
+
     </section>
 
 </main>
 
+
+<!-- RODAPÉ -->
+
 <footer class="site-footer">
+
     <div class="container">
+
         <h3>EYES TO EARTH</h3>
+
         <p>
             Observação da Terra e Inteligência Artificial para a
             monitorização sustentável dos recursos hídricos.
         </p>
-        <p>Rio Incomáti · Marracuene · Moçambique</p>
-        <p>© 2026 EYES TO EARTH. Todos os direitos reservados.</p>
-    </div>
-</footer>
 
-<script src="js/script.js"></script>
+        <p>Rio Incomáti · Marracuene · Moçambique</p>
+
+        <p>© 2026 EYES TO EARTH. Todos os direitos reservados.</p>
+
+    </div>
+
+</footer>
 
 </body>
 </html>
