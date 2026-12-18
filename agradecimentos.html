@@ -4,8 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <meta name="description" content="Agradecimentos aos parceiros, formadores, mentores e comunidades que apoiaram o EYES TO EARTH.">
+
     <title>Agradecimentos | EYES TO EARTH</title>
+
     <link rel="stylesheet" href="css/styles.css">
 
     <style>
@@ -35,7 +38,7 @@
             line-height: 1.8;
         }
 
-        .thanks-divider {
+        .special-thanks .thanks-divider {
             width: 65px;
             height: 4px;
             background: #18864b;
@@ -44,9 +47,33 @@
             margin: 20px 0;
         }
 
+        /* LOGÓTIPO NO CABEÇALHO */
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+        }
+
+        .logo img {
+            width: 48px;
+            height: 48px;
+            object-fit: contain;
+        }
+
+        .logo span {
+            color: #145c37;
+            font-weight: 800;
+        }
+
         @media (max-width: 600px) {
             .special-thanks {
                 padding: 22px;
+            }
+
+            .logo img {
+                width: 40px;
+                height: 40px;
             }
         }
     </style>
@@ -54,9 +81,18 @@
 
 <body>
 
+<!-- CABEÇALHO -->
 <header class="site-header">
     <div class="container">
-        <a href="index.html" class="logo">EYES TO EARTH</a>
+
+        <a href="index.html" class="logo">
+
+            <img src="assets/images/Logo.jpg"
+                 alt="Logótipo EYES TO EARTH">
+
+            <span>EYES TO EARTH</span>
+
+        </a>
 
         <nav class="main-nav">
             <a href="index.html">Início</a>
@@ -69,14 +105,16 @@
             <a href="agradecimentos.html">Agradecimentos</a>
             <a href="contactos.html">Contactos</a>
         </nav>
+
     </div>
 </header>
 
 <main>
 
-    <!-- CABEÇALHO DA PÁGINA -->
+    <!-- BANNER PRINCIPAL -->
     <section class="page-banner">
         <div class="container">
+
             <p>RECONHECIMENTO E GRATIDÃO</p>
 
             <h1>Os Nossos Agradecimentos</h1>
@@ -86,13 +124,14 @@
                 é também resultado de oportunidades, orientação,
                 confiança e colaboração.
             </p>
+
         </div>
     </section>
 
     <section class="section">
         <div class="container">
 
-            <!-- AGRADECIMENTO ESPECIAL -->
+            <!-- AGRADECIMENTO ESPECIAL À DRA. DINELSA -->
             <div class="special-thanks">
 
                 <p class="eyebrow">
@@ -203,8 +242,10 @@
 
 </main>
 
+<!-- RODAPÉ -->
 <footer class="site-footer">
     <div class="container">
+
         <h3>EYES TO EARTH</h3>
 
         <p>
@@ -214,6 +255,7 @@
         <p>
             © 2026 EYES TO EARTH. Todos os direitos reservados.
         </p>
+
     </div>
 </footer>
 
